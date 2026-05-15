@@ -1,0 +1,3 @@
+# PulseWire AI — Root requirements (all members merged)
+# Use this from the project root for full deployment.
+-r backend/requirements.txt

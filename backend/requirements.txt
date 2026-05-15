@@ -1,0 +1,38 @@
+# PulseWire AI — Backend Dependencies
+# Member 2: FastAPI + MongoDB Core
+# ----------------------------------
+
+# Web framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# MongoDB async driver
+motor>=3.4.0
+pymongo>=4.7.0
+
+# Data validation — use latest so pip finds pre-built wheels for Python 3.14
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# HTTP client (used by Member 3/4 for external API calls)
+httpx>=0.27.0
+
+# DNS (required by pymongo for Atlas SRV)
+dnspython>=2.6.0
+
+# ---------------------------------------------------------------------------
+# Member 3 — AI Agents (install when integrating)
+# ---------------------------------------------------------------------------
+# crewai>=0.28.0
+# google-generativeai>=0.5.0
+# feedparser>=6.0.11      # for RSS ingestion
+
+# ---------------------------------------------------------------------------
+# Member 4 — Publishing (install when integrating)
+# ---------------------------------------------------------------------------
+# python-telegram-bot>=21.0.0
+# praw>=7.7.0             # Reddit API
+# aiohttp>=3.9.0          # Discord webhooks
