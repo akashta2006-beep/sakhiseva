@@ -55,18 +55,12 @@ async def execute_workflow(workflow_id: str, topic: str, source_url: str | None)
         # ---------------------------------------------------------------
         # INTEGRATION POINT — Member 3 AI Agents
         # ---------------------------------------------------------------
-        # Once Member 3 pushes backend/agents/pipeline.py, uncomment:
-        #
-        #   from agents.pipeline import run_agent_pipeline
-        #   await run_agent_pipeline(
-        #       workflow_id=workflow_id,
-        #       topic=topic,
-        #       source_url=source_url,
-        #   )
-        #
-        # Until then we stub the call so the backend remains runnable.
-        # ---------------------------------------------------------------
-        await _stub_pipeline(workflow_id, topic)
+        from agents.pipeline import run_agent_pipeline
+        await run_agent_pipeline(
+            workflow_id=workflow_id,
+            topic=topic,
+            source_url=source_url,
+        )
 
         # Mark complete
         await update_workflow_status(workflow_id, WorkflowStatus.completed)

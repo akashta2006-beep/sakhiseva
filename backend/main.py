@@ -5,10 +5,12 @@ Member 2: Backend Core
 
 import logging
 import uvicorn
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.responses import JSONResponse
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 
-from database.connection import connect_db, close_db
+from database.connection import connect_db, close_db, db
 from routes.webhook import router as webhook_router
 from routes.workflows import router as workflow_router
 from routes.articles import router as articles_router
@@ -52,17 +54,18 @@ app.add_middleware(
 # ---------------------------------------------------------------------------
 # Database lifecycle events
 # ---------------------------------------------------------------------------
-@app.on_event("startup")
-async def startup_event():
+from contextlib import asynccontextmanager
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
     logger.info("🚀 PulseWire AI backend starting up …")
     await connect_db()
     logger.info("✅ MongoDB Atlas connected")
-
-
-@app.on_event("shutdown")
-async def shutdown_event():
+    yield
     logger.info("🛑 PulseWire AI backend shutting down …")
     await close_db()
+
+app.router.lifespan_context = lifespan
 
 
 # ---------------------------------------------------------------------------
@@ -88,7 +91,46 @@ async def root():
 
 @app.get("/health", tags=["Health"])
 async def health():
-    return {"status": "ok"}
+    try:
+        # Check MongoDB connection
+        await db().command("ping")
+        return {
+            "status": "ok",
+            "database": "connected"
+        }
+    except Exception as e:
+        return JSONResponse(
+            status_code=503,
+            content={"status": "error", "database": str(e)}
+        )
+
+
+# ---------------------------------------------------------------------------
+# Global Exception Handlers
+# ---------------------------------------------------------------------------
+@app.exception_handler(RequestValidationError)
+async def validation_exception_handler(request: Request, exc: RequestValidationError):
+    return JSONResponse(
+        status_code=422,
+        content={
+            "success": False,
+            "error": "Validation Error",
+            "detail": exc.errors(),
+            "body": exc.body
+        },
+    )
+
+@app.exception_handler(Exception)
+async def generic_exception_handler(request: Request, exc: Exception):
+    logger.exception("Unhandled error: %s", exc)
+    return JSONResponse(
+        status_code=500,
+        content={
+            "success": False,
+            "error": "Internal Server Error",
+            "detail": str(exc)
+        },
+    )
 
 
 # ---------------------------------------------------------------------------

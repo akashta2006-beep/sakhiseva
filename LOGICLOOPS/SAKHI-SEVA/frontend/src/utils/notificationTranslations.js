@@ -1,0 +1,225 @@
+export const notificationTranslations = {
+  en: {
+    // Types/Titles
+    period_title: "🩸 Period Tracker",
+    water_title: "💧 Hydration Check",
+    nutrition_title: "🥗 Nutrition Alert",
+    medicine_title: "💊 Medicine Reminder",
+    iron_title: "🥬 Weekly Iron Supplement",
+    scheme_title: "🏛️ Govt Scheme Alert",
+    sos_title: "🚨 SOS Emergency Alert",
+    hygiene_title: "🧼 School Hygiene Feedback",
+    risk_title: "⚠️ Health Risk Warning",
+    village_title: "🏘️ Village Health Awareness",
+
+    // Templates
+    period_upcoming: "Your next period is expected in {days} days.",
+    period_symptoms: "Track your symptoms and mood today.",
+    period_ovulation: "You are currently in your peak Ovulation Phase.",
+    water_intake: "Drink more water today. Hydration is key.",
+    nutrition_log: "Please log your meals for today in the nutrition tracker.",
+    nutrition_iron: "Increase iron-rich foods like spinach, beetroot, and jaggery.",
+    medicine_daily: "Time to take your daily prescribed health supplements.",
+    iron_tablet: "Time to take your weekly iron tablet.",
+    iron_supplement: "Do not miss today's supplements for healthy blood counts.",
+    scheme_new: "New women welfare scheme available! Tap to check eligibility.",
+    scheme_eligible: "You are eligible for the {schemeName} scheme.",
+    sos_triggered: "Emergency alert triggered! Local NGO and contacts have been notified.",
+    hygiene_feedback: "Please log hygiene feedback for {schoolName} toilets today.",
+    health_fatigue: "You reported fatigue recently. Increase iron-rich foods and hydration.",
+    health_risk_heavy: "Heavy bleeding reported. We recommend consulting your nearby ASHA worker.",
+    village_camp: "Sanitation and healthcare camp organized in {villageName} this Saturday!"
+  },
+  hi: {
+    period_title: "🩸 पीरियड ट्रैकर",
+    water_title: "💧 पानी की जांच",
+    nutrition_title: "🥗 पोषण अलर्ट",
+    medicine_title: "💊 दवा अनुस्मारक",
+    iron_title: "🥬 साप्ताहिक आयरन सप्लीमेंट",
+    scheme_title: "🏛️ सरकारी योजना अलर्ट",
+    sos_title: "🚨 SOS आपातकालीन अलर्ट",
+    hygiene_title: "🧼 स्कूल स्वच्छता फीडबैक",
+    risk_title: "⚠️ स्वास्थ्य जोखिम चेतावनी",
+    village_title: "🏘️ ग्राम स्वास्थ्य जागरूकता",
+
+    period_upcoming: "आपका अगला पीरियड {days} दिनों में होने की उम्मीद है।",
+    period_symptoms: "आज अपने लक्षणों और मूड को ट्रैक करें।",
+    period_ovulation: "आप वर्तमान में अपने चरम ओव्यूलेशन चरण में हैं।",
+    water_intake: "आज अधिक पानी पिएं। हाइड्रेटेड रहना महत्वपूर्ण है।",
+    nutrition_log: "कृपया आज के अपने भोजन को पोषण ट्रैकर में लॉग करें।",
+    nutrition_iron: "पालक, चुकंदर और गुड़ जैसे आयरन से भरपूर खाद्य पदार्थ बढ़ाएं।",
+    medicine_daily: "आपकी दैनिक स्वास्थ्य पूरक दवाएं लेने का समय हो गया है।",
+    iron_tablet: "अपनी साप्ताहिक आयरन की गोली लेने का समय हो गया है।",
+    iron_supplement: "स्वस्थ रक्त कोशिकाओं के लिए आज की दवाएं लेना न भूलें।",
+    scheme_new: "नई महिला कल्याण योजना उपलब्ध है! पात्रता जांचने के लिए टैप करें।",
+    scheme_eligible: "आप {schemeName} योजना के लिए पात्र हैं।",
+    sos_triggered: "आपातकालीन अलर्ट सक्रिय! स्थानीय एनजीओ और संपर्कों को सूचित कर दिया गया है।",
+    hygiene_feedback: "कृपया आज {schoolName} के शौचालयों के लिए स्वच्छता फीडबैक दें।",
+    health_fatigue: "आपने हाल ही में थकान की शिकायत की। आयरन युक्त खाद्य पदार्थ और पानी बढ़ाएं।",
+    health_risk_heavy: "अत्यधिक रक्तस्राव की रिपोर्ट। हम अपनी नजदीकी आशा कार्यकर्ता से परामर्श करने की सलाह देते हैं।",
+    village_camp: "इस शनिवार को {villageName} में स्वच्छता और स्वास्थ्य शिविर का आयोजन किया गया है!"
+  },
+  kn: {
+    period_title: "🩸 ಮುಟ್ಟು ಟ್ರ್ಯಾಕರ್",
+    water_title: "💧 ನೀರಿನ ತಪಾಸಣೆ",
+    nutrition_title: "🥗 ಪೌಷ್ಟಿಕಾಂಶದ ಎಚ್ಚರಿಕೆ",
+    medicine_title: "💊 ಔಷಧಿ ಜ್ಞಾಪನೆ",
+    iron_title: "🥬 ಸಾಪ್ತಾಹಿಕ ಕಬ್ಬಿಣದ ಪೂರಕ",
+    scheme_title: "🏛️ ಸರ್ಕಾರಿ ಯೋಜನೆ ಎಚ್ಚರಿಕೆ",
+    sos_title: "🚨 SOS ತುರ್ತು ಎಚ್ಚರಿಕೆ",
+    hygiene_title: "🧼 ಶಾಲಾ ನೈರ್ಮಲ್ಯ ಪ್ರತಿಕ್ರಿಯೆ",
+    risk_title: "⚠️ ಆರೋಗ್ಯ ಅಪಾಯದ ಎಚ್ಚರಿಕೆ",
+    village_title: "🏘️ ಗ್ರಾಮ ಆರೋಗ್ಯ ಜಾಗೃತಿ",
+
+    period_upcoming: "ನಿಮ್ಮ ಮುಂದಿನ ಮುಟ್ಟು {days} ದಿನಗಳಲ್ಲಿ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ.",
+    period_symptoms: "ಇಂದು ನಿಮ್ಮ ಲಕ್ಷಣಗಳು ಮತ್ತು ಮನಸ್ಥಿತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.",
+    period_ovulation: "ನೀವು ಪ್ರಸ್ತುತ ನಿಮ್ಮ ಗರಿಷ್ಠ ಅಂಡೋತ್ಪತ್ತಿ ಹಂತದಲ್ಲಿದ್ದೀರಿ.",
+    water_intake: "ಇಂದು ಹೆಚ್ಚು ನೀರು ಕುಡಿಯಿರಿ. ದೇಹಕ್ಕೆ ನೀರು ಅಗತ್ಯ.",
+    nutrition_log: "ದಯವಿಟ್ಟು ಇಂದು ನಿಮ್ಮ ಆಹಾರವನ್ನು ಪೌಷ್ಟಿಕಾಂಶ ಟ್ರ್ಯಾಕರ್‌ನಲ್ಲಿ ದಾಖಲಿಸಿ.",
+    nutrition_iron: "ಪಾಲಕ್ ಸೊಪ್ಪು, ಬೀಟ್‌ರೂಟ್ ಮತ್ತು ಬೆಲ್ಲದಂತಹ ಕಬ್ಬಿಣಯುಕ್ತ ಆಹಾರವನ್ನು ಹೆಚ್ಚಿಸಿ.",
+    medicine_daily: "ನಿಮ್ಮ ದೈನಂದಿನ ಆರೋಗ್ಯ ಪೂರಕಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯವಾಗಿದೆ.",
+    iron_tablet: "ನಿಮ್ಮ ಸಾಪ್ತಾಹಿಕ ಕಬ್ಬಿಣದ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯವಾಗಿದೆ.",
+    iron_supplement: "ರಕ್ತದ ಕೊರತೆ ತಡೆಗಟ್ಟಲು ಇಂದಿನ ಪೂರಕಗಳನ್ನು ತಪ್ಪಿಸಬೇಡಿ.",
+    scheme_new: "ಹೊಸ ಮಹಿಳಾ ಕಲ್ಯಾಣ ಯೋಜನೆ ಲಭ್ಯವಿದೆ! ಅರ್ಹತೆ ತಿಳಿಯಲು ಕ್ಲಿಕ್ ಮಾಡಿ.",
+    scheme_eligible: "ನೀವು {schemeName} ಯೋಜನೆಗೆ ಅರ್ಹರಾಗಿದ್ದೀರಿ.",
+    sos_triggered: "ತುರ್ತು ಎಚ್ಚರಿಕೆ ಸಕ್ರಿಯವಾಗಿದೆ! ಸ್ಥಳೀಯ NGO ಮತ್ತು ಸಂಪರ್ಕಗಳಿಗೆ ತಿಳಿಸಲಾಗಿದೆ.",
+    hygiene_feedback: "ದಯವಿಟ್ಟು ಇಂದು {schoolName} ಶೌಚಾಲಯದ ಸ್ವಚ್ಛತೆಯ ಬಗ್ಗೆ ಮಾಹಿತಿ ನೀಡಿ.",
+    health_fatigue: "ನೀವು ಇತ್ತೀಚೆಗೆ ಆಯಾಸವನ್ನು ವರದಿ ಮಾಡಿದ್ದೀರಿ. ಕಬ್ಬಿಣಯುಕ್ತ ಆಹಾರ ಮತ್ತು ನೀರು ಸೇವನೆ ಹೆಚ್ಚಿಸಿ.",
+    health_risk_heavy: "ಹೆಚ್ಚು ರಕ್ತಸ್ರಾವ ವರದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಹತ್ತಿರದ ಆಶಾ ಕಾರ್ಯಕರ್ತೆಯರನ್ನು ಸಂಪರ್ಕಿಸಲು ಶಿಫಾರಸು ಮಾಡುತ್ತೇವೆ.",
+    village_camp: "ಈ ಶನಿವಾರ {villageName} ನಲ್ಲಿ ನೈರ್ಮಲ್ಯ ಮತ್ತು ಆರೋಗ್ಯ ಶಿಬಿರವನ್ನು ಆಯೋಜಿಸಲಾಗಿದೆ!"
+  },
+  te: {
+    period_title: "🩸 పీరియడ్ ట్రాకర్",
+    water_title: "💧 హైడ్రేషన్ చెక్",
+    nutrition_title: "🥗 పోషకాహార అలర్ట్",
+    medicine_title: "💊 మందుల రిమైండర్",
+    iron_title: "🥬 వారపు ఐరన్ సప్లిమెంట్",
+    scheme_title: "🏛️ ప్రభుత్వ పథకం అలర్ట్",
+    sos_title: "🚨 SOS అత్యవసర అలర్ట్",
+    hygiene_title: "🧼 పాఠశాల పరిశుభ్రత ఫీడ్‌బ్యాక్",
+    risk_title: "⚠️ ఆరోగ్య ప్రమాద హెచ్చరిక",
+    village_title: "🏘️ గ్రామ ఆరోగ్య అవగాహన",
+
+    period_upcoming: "మీ తదుపరి పీరియడ్ {days} రోజుల్లో రావచ్చు.",
+    period_symptoms: "ఈ రోజు మీ లక్షణాలను మరియు మానసిక స్థితిని ట్రాక్ చేయండి.",
+    period_ovulation: "మీరు ప్రస్తుతం అండోత్పత్తి దశలో ఉన్నారు.",
+    water_intake: "ఈ రోజు ఎక్కువ నీరు త్రాగాలి. హైడ్రేషన్ ముఖ్యం.",
+    nutrition_log: "దయచేసి ఈ రోజు మీ భోజనాన్ని న్యూట్రిషన్ ట్రాకర్‌లో నమోదు చేయండి.",
+    nutrition_iron: "పాలకూర, బీట్‌రూట్ మరియు బెల్లం వంటి ఐరన్ అధికంగా ఉండే ఆహారాన్ని తీసుకోండి.",
+    medicine_daily: "మీ రోజువారీ ఆరోగ్య సప్లిమెంట్లను తీసుకునే సమయం అయింది.",
+    iron_tablet: "మీ వారపు ఐరన్ టాబ్లెట్ తీసుకునే సమయం అయింది.",
+    iron_supplement: "ఆరోగ్యకరమైన రక్త కణాల కోసం ఈ రోజు మందులు వేసుకోవడం మర్చిపోవద్దు.",
+    scheme_new: "కొత్త మహిళా సంక్షేమ పథకం అందుబాటులో ఉంది! అర్హతను తనిఖీ చేయడానికి నొక్కండి.",
+    scheme_eligible: "మీరు {schemeName} పథకానికి అర్హులు.",
+    sos_triggered: "అత్యవసర అలర్ట్ యాక్టివేట్ అయింది! స్థానిక NGO మరియు కాంటాక్ట్‌లకు సమాచారం అందింది.",
+    hygiene_feedback: "దయచేసి ఈ రోజు {schoolName} మరుగుదొడ్ల పరిశుభ్రతపై అభిప్రాయం తెలపండి.",
+    health_fatigue: "మీరు ఇటీవల అలసటగా ఉన్నట్లు తెలిపారు. ఐరన్ ఆహారాలు మరియు హైడ్రేషన్ పెంచండి.",
+    health_risk_heavy: "అధిక రక్తస్రావం నమోదైంది. మీ సమీప ఆశా కార్యకర్తను సంప్రదించాల్సిందిగా సూచిస్తున్నాము.",
+    village_camp: "ఈ శనివారం {villageName} లో పరిశుభ్రత మరియు ఆరోగ్య సదస్సు నిర్వహించబడుతోంది!"
+  },
+  ta: {
+    period_title: "🩸 மாதவிடாய் டிராக்கர்",
+    water_title: "💧 குடிநீர் சரிபார்ப்பு",
+    nutrition_title: "🥗 ஊட்டச்சத்து எச்சரிக்கை",
+    medicine_title: "💊 மருந்து நினைவூட்டல்",
+    iron_title: "🥬 வாராந்திர இரும்புச்சத்து மாத்திரை",
+    scheme_title: "🏛️ அரசு திட்ட எச்சரிக்கை",
+    sos_title: "🚨 SOS அவசர எச்சரிக்கை",
+    hygiene_title: "🧼 பள்ளி சுகாதார கருத்து",
+    risk_title: "⚠️ சுகாதார ஆபத்து எச்சரிக்கை",
+    village_title: "🏘️ கிராம சுகாதார விழிப்புணர்வு",
+
+    period_upcoming: "உங்கள் அடுத்த மாதவிடாய் {days} நாட்களில் எதிர்பார்க்கப்படுகிறது.",
+    period_symptoms: "இன்று உங்கள் அறிகுறிகளையும் மனநிலையையும் கண்காணியுங்கள்.",
+    period_ovulation: "நீங்கள் தற்போது கருமுட்டை வெளியீட்டு கட்டத்தில் உள்ளீர்கள்.",
+    water_intake: "இன்று அதிக தண்ணீர் குடிக்கவும். நீரேற்றம் முக்கியம்.",
+    nutrition_log: "தயவுசெய்து இன்றைய உணவை ஊட்டச்சத்து டிராக்கரில் பதிவு செய்யவும்.",
+    nutrition_iron: "கீரை, பீட்ரூட் மற்றும் வெல்லம் போன்ற இரும்புச்சத்து நிறைந்த உணவுகளை அதிகரிக்கவும்.",
+    medicine_daily: "உங்களது தினசரி சத்து மாத்திரைகளை உட்கொள்ளும் நேரம் இது.",
+    iron_tablet: "உங்களது வாராந்திர இரும்பு மாத்திரையை எடுக்க வேண்டிய நேரம் இது.",
+    iron_supplement: "இரத்த சோகையைத் தடுக்க இன்றைய சத்து மாத்திரைகளைத் தவறவிடாதீர்கள்.",
+    scheme_new: "புதிய பெண்கள் நலத் திட்டம் கிடைக்கிறது! தகுதியைச் சரிபார்க்க தட்டவும்.",
+    scheme_eligible: "நீங்கள் {schemeName} திட்டத்திற்கு தகுதியுடையவர்.",
+    sos_triggered: "அவசர எச்சரிக்கை தூண்டப்பட்டது! உள்ளூர் NGO மற்றும் தொடர்புகளுக்கு அறிவிக்கப்பட்டுள்ளது.",
+    hygiene_feedback: "தயவுசெய்து இன்று {schoolName} கழிப்பறை தூய்மை குறித்து கருத்து தெரிவிக்கவும்.",
+    health_fatigue: "நீங்கள் சமீபத்தில் சோர்வாக இருப்பதாகக் கூறினீர்கள். இரும்புச்சத்து உணவுகளையும் தண்ணீரையும் அதிகரிக்கவும்.",
+    health_risk_heavy: "அதிக இரத்தப்போக்கு பதிவாகியுள்ளது. உங்கள் அருகிலுள்ள ஆஷா பணியாளரை அணுக பரிந்துரைக்கிறோம்.",
+    village_camp: "இந்த சனிக்கிழமை {villageName} இல் சுகாதார மற்றும் விழிப்புணர்வு முகாம் நடத்தப்படுகிறது!"
+  },
+  ml: {
+    period_title: "🩸 പിരീഡ് ട്രാക്കർ",
+    water_title: "💧 കുടിവെള്ള പരിശോധന",
+    nutrition_title: "🥗 പോഷകാഹാര മുന്നറിയിപ്പ്",
+    medicine_title: "💊 മരുന്ന് ഓർമ്മപ്പെടുത്തൽ",
+    iron_title: "🥬 പ്രതിവാര ഇരുമ്പ് ഗുളിക",
+    scheme_title: "🏛️ സർക്കാർ പദ്ധതി അറിയിപ്പ്",
+    sos_title: "🚨 SOS അടിയന്തിര സന്ദേശം",
+    hygiene_title: "🧼 സ്കൂൾ ശുചിത്വ പ്രതികരണം",
+    risk_title: "⚠️ ആരോഗ്യ സുരക്ഷാ മുന്നറിയിപ്പ്",
+    village_title: "🏘️ ഗ്രാമ ആരോഗ്യ ബോധവൽക്കരണം",
+
+    period_upcoming: "നിങ്ങളുടെ അടുത്ത പിരീഡ് {days} ദിവസത്തിനുള്ളിൽ പ്രതീക്ഷിക്കുന്നു.",
+    period_symptoms: "ഇന്ന് നിങ്ങളുടെ ലക്ഷണങ്ങളും മാനസികാവസ്ഥയും രേഖപ്പെടുത്തുക.",
+    period_ovulation: "നിങ്ങൾ ഇപ്പോൾ അണ്ഡോത്പാദന ഘട്ടത്തിലാണ്.",
+    water_intake: "ഇന്ന് കൂടുതൽ വെള്ളം കുടിക്കുക. ജലാംശം നിലനിർത്തുക.",
+    nutrition_log: "ദയവായി ഇന്നത്തെ ഭക്ഷണം പോഷകാഹാര ട്രാക്കറിൽ രേഖപ്പെടുത്തുക.",
+    nutrition_iron: "ചീര, ബീറ്റ്‌റൂട്ട്, ശർക്കര പോലുള്ള ഇരുമ്പ് അടങ്ങിയ ഭക്ഷണങ്ങൾ കഴിക്കുക.",
+    medicine_daily: "നിങ്ങളുടെ ദിവസേനയുള്ള സപ്ലിമെന്റുകൾ കഴിക്കാൻ സമയമായി.",
+    iron_tablet: "നിങ്ങളുടെ പ്രതിവാര ഇരുമ്പ് ഗുളിക കഴിക്കാൻ സമയമായി.",
+    iron_supplement: "രക്തക്കുറവ് തടയാൻ ഇന്നത്തെ സപ്ലിമെന്റുകൾ മുടക്കരുത്.",
+    scheme_new: "പുതിയ വനിതാ ക്ഷേമ പദ്ധതി ലഭ്യമാണ്! യോഗ്യത പരിശോധിക്കാൻ ക്ലിക്ക് ചെയ്യുക.",
+    scheme_eligible: "നിങ്ങൾ {schemeName} പദ്ധതിക്ക് അർഹനാണ്.",
+    sos_triggered: "അടിയന്തിര മുന്നറിയിപ്പ് സജീവമാക്കി! എൻജിഒയ്ക്കും ബന്ധുക്കൾക്കും സന്ദേശം അയച്ചു.",
+    hygiene_feedback: "ദയവായി ഇന്ന് {schoolName} ശുചിത്വത്തെക്കുറിച്ച് അഭിപ്രായം രേഖപ്പെടുത്തുക.",
+    health_fatigue: "നിങ്ങൾക്ക് അടുത്തിടെ ക്ഷീണം അനുഭവപ്പെട്ടു. ഇരുമ്പ് അടങ്ങിയ ഭക്ഷണവും വെള്ളവും കൂട്ടുക.",
+    health_risk_heavy: "അമിത രക്തസ്രാവം റിപ്പോർട്ട് ചെയ്തു. അടുത്തുള്ള ആശാ പ്രവർത്തകയെ കാണാൻ ശുപാർശ ചെയ്യുന്നു.",
+    village_camp: "ഈ ശനിയാഴ്ച {villageName} ൽ ശുചിത്വ-ആരോഗ്യ ക്യാമ്പ് സംഘടിപ്പിച്ചിരിക്കുന്നു!"
+  },
+  mr: {
+    period_title: "🩸 मासिक पाळी ट्रॅकर",
+    water_title: "💧 पाण्याची तपासणी",
+    nutrition_title: "🥗 पोषण अलर्ट",
+    medicine_title: "💊 औषध स्मरणपत्र",
+    iron_title: "🥬 साप्ताहिक लोह सप्लीमेंट",
+    scheme_title: "🏛️ सरकारी योजना अलर्ट",
+    sos_title: "🚨 SOS आणीबाणी अलर्ट",
+    hygiene_title: "🧼 शाळा स्वच्छता अभिप्राय",
+    risk_title: "⚠️ आरोग्य धोक्याचा इशारा",
+    village_title: "🏘️ ग्राम आरोग्य जागरूकता",
+
+    period_upcoming: "तुमची पुढची मासिक पाळी {days} दिवसांत येण्याची शक्यता आहे.",
+    period_symptoms: "आज तुमच्या लक्षणांची आणि मूडची नोंद करा.",
+    period_ovulation: "तुम्ही सध्या ओव्हुलेशन टप्प्यात आहात.",
+    water_intake: "आज जास्त पाणी प्या. शरीरात पाणी राहणे महत्वाचे आहे.",
+    nutrition_log: "कृपया आजच्या जेवणाची नोंद न्यूट्रिशन ट्रॅकरमध्ये करा.",
+    nutrition_iron: "पालक, बीटरूट आणि गूळ यांसारखे लोहयुक्त पदार्थ जास्त खा.",
+    medicine_daily: "तुमची रोजची औषधे घेण्याची वेळ झाली आहे.",
+    iron_tablet: "तुमची साप्ताहिक लोहाची गोळी घेण्याची वेळ झाली आहे.",
+    iron_supplement: "चांगल्या आरोग्यासाठी आजची औषधे चुकवू नका.",
+    scheme_new: "नवीन महिला कल्याण योजना उपलब्ध आहे! पात्रता तपासण्यासाठी टॅप करा.",
+    scheme_eligible: "तुम्ही {schemeName} योजनेसाठी पात्र आहात.",
+    sos_triggered: "आणीबाणी अलर्ट सक्रिय! स्थानिक NGO आणि संपर्कांना सूचित केले आहे.",
+    hygiene_feedback: "कृपया आज {schoolName} स्वच्छतागृहाच्या स्वच्छतेबद्दल अभिप्राय द्या.",
+    health_fatigue: "तुम्हाला अलीकडे थकवा जाणवला. लोहयुक्त आहार आणि पाण्याचे प्रमाण वाढवा.",
+    health_risk_heavy: "अति रक्तस्त्राव नोंदवला गेला आहे. जवळच्या आशा कार्यकर्त्याचा सल्ला घ्या.",
+    village_camp: "या शनिवारी {villageName} मध्ये स्वच्छता आणि आरोग्य शिबिर आयोजित केले आहे!"
+  }
+};
+
+export const getNotifTranslation = (lang, key, data = {}) => {
+  const dict = notificationTranslations[lang] || notificationTranslations['en'];
+  let text = dict[key] || notificationTranslations['en'][key] || key;
+  
+  // Replace template variables like {days} or {schemeName}
+  Object.keys(data).forEach(varName => {
+    text = text.replace(new RegExp(`{${varName}}`, 'g'), data[varName]);
+  });
+  
+  return text;
+};
+
+export const getNotifTitle = (lang, type) => {
+  const dict = notificationTranslations[lang] || notificationTranslations['en'];
+  const titleKey = `${type}_title`;
+  return dict[titleKey] || notificationTranslations['en'][titleKey] || "🔔 Notification";
+};

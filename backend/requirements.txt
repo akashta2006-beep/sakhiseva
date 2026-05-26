@@ -26,9 +26,10 @@ dnspython>=2.6.0
 # ---------------------------------------------------------------------------
 # Member 3 — AI Agents (install when integrating)
 # ---------------------------------------------------------------------------
-# crewai>=0.28.0
-# google-generativeai>=0.5.0
-# feedparser>=6.0.11      # for RSS ingestion
+crewai>=0.28.0
+google-generativeai>=0.5.0
+langchain-google-genai>=1.0.0
+feedparser>=6.0.11      # for RSS ingestion
 
 # ---------------------------------------------------------------------------
 # Member 4 — Publishing (install when integrating)
